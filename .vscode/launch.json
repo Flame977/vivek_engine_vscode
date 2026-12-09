@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Vivek Engine (x64)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/x64/Debug/Vivek_Engine.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [
+                {
+                    "name": "VULKAN_SDK",
+                    "value": "${env:VULKAN_SDK}"
+                }
+            ],
+            "externalConsole": false,
+            "preLaunchTask": "Build Vivek Engine (Debug x64)"
+        }
+    ]
+}
